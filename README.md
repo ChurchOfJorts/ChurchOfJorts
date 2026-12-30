@@ -4,7 +4,7 @@
 
 I'm Morgen and I go by ChurchOfJorts. Professionally, I'm a Security Analyst with an interest in Powershell, malware analysis/reverse engineering, and attack path remediation via Bloodhound.
 
-Outside of that, I love to talk about rock climbing, guitars, and calisthenics.
+Outside of that, I like rock climbing, guitars, and buhurt.
 
 You can find my personal site at
 - https://churchofjorts.com/
@@ -14,21 +14,6 @@ You can find my personal site at
 .
 
 .
-
--------
-
-###
-
-The primary languages I like to work in are Powershell, Golang, and Nim! I'm hoping to add more C# and Rust to the rotation 
-<!--GitHub Stats -->
-<br clear="both">
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChurchOfJorts&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="languages graph"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ChurchOfJorts&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="languages graph"/>
-</div>
-
-###
-
 -------
 ## Certifications
 I currently hold the following certifications:
